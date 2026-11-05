@@ -1,20 +1,12 @@
 #include <stdio.h>
 int main ()
 {
-		int i=1;
-		printf("cac so tu 1 den 10: ");
-		while (i>=10)
+		int arr [10] ={ 5,12,7,25,3,19,8,14,1,30};
+		printf ("cac phan tu trong mang la :\n");
+		int i;
+		for ( i=0; i<10; i++)
 {
-		printf("%d", i);
-		i++;
-}
-	//in nguoc lai  tu 10 ve 1
-	 i=10;
-	printf ("\ncac so tu 1 ve 10:");
-	while (i>=1)
-	{
-	printf ("%d",i);
-	i--;
-}
-return 0;
-}
+		printf ("arr[%d])=%d\n" , i, arr[i]);
+		}
+		return 0; 
+		}
